@@ -35,7 +35,7 @@
     "@openai/agents-extensions": "^0.1.5",
     "@openai/agents-realtime": "^0.1.4",
     "dotenv": "^17.2.2",
-    "fastify": "^4.28.1",
+    "fastify": "^5.12.8",
     "zod": "^3.23.8"
   }
 }
